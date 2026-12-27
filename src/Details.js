@@ -1,10 +1,7 @@
-// Enter all your detials in this file
-// Logo images
 import logogradient from "./assets/logo.svg";
 import logo from "./assets/logo2.svg";
-// Profile Image
-import profile from "./assets/profile.jpg";
-// Tech stack images
+import profile from "./assets/profile.png";
+
 import html from "./assets/techstack/html.png";
 import css from "./assets/techstack/css.png";
 import sass from "./assets/techstack/sass.png";
@@ -19,80 +16,64 @@ import git from "./assets/techstack/git.png";
 import npm from "./assets/techstack/npm.png";
 import postman from "./assets/techstack/postman.png";
 import figma from "./assets/techstack/figma.png";
-// Porject Images
-import projectImage1 from "./assets/projects/project1.jpg";
-import projectImage2 from "./assets/projects/project2.jpg";
-import projectImage3 from "./assets/projects/project3.jpg";
-import projectImage4 from "./assets/projects/project4.jpg";
-import projectImage5 from "./assets/projects/project5.jpg";
-import projectImage6 from "./assets/projects/project6.jpg";
 
-// Logos
 export const logos = {
   logogradient: logogradient,
   logo: logo,
 };
 
-// Enter your Personal Details here
 export const personalDetails = {
-  name: "Pavan MG",
-  tagline: "I build things for web",
+  name: "Prince Rahi",
+  tagline: "Graphic Designer & 3D Modeling Specialist",
   img: profile,
-  about: `Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.`,
+  about:
+    "I am a Graphic Designer and 3D Modeler trained at Arena Animation. I create clean brand identities, logos, posters, social media creatives, and detailed 3D props, products, renders, and wireframes using Autodesk Maya, Blender, Photoshop, Illustrator, and Canva. Currently pursuing my B.A. and actively looking for an internship opportunity to contribute creative visuals to a design team.",
 };
 
-// Enter your Social Media URLs here
 export const socialMediaUrl = {
-  linkdein: "https://www.linkedin.com/",
-  github: "https://www.github.com/",
-  twitter: "https://twitter.com/",
-  instagram: "https://www.instagram.com/",
+  linkdein: "https://www.linkedin.com/in/vinay-r-48b54b254",
+  github: "https://github.com/63prince",
+  twitter: "",
+  instagram: "https://www.instagram.com/the_prince_r",
 };
 
-// Enter your Work Experience here
+
+
+
 export const workDetails = [
   {
-    Position: "Frontend Web Developer",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Full Time",
-    Duration: "Sep 2021 - Dec 2021",
+    Position: "Freelance Graphic & 3D Designer",
+    Company: "Self-Employed / Client Projects",
+    Location: "Indore, India",
+    Type: "Freelance",
+    Duration: "2024 - Present",
   },
   {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  },
-  {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
+    Position: "3D Modeling, Video Editing & Graphic Design",
+    Company: "Arena Animation",
+    Location: "Indore, India",
+    Type: "Certification Course",
+    Duration: "Completed",
   },
 ];
 
-// Enter your Education Details here
 export const eduDetails = [
   {
-    Position: "Frontend Development",
-    Company: "Udemy, YouTube, Google, Medium",
-    Location: "Online",
-    Type: "Full Time",
-    Duration: "Jan 2022 - Present",
+    Position: "Bachelor of Arts (B.A.) - 3rd Year",
+    Company: "DAVV (Devi Ahilya Vishwavidyalaya)",
+    Location: "Indore, India",
+    Type: "Undergraduate",
+    Duration: "Pursuing",
   },
   {
-    Position: "Bachelor in Electronics & Communication",
-    Company: `Your College Name here`,
-    Location: "Bengaluru",
+    Position: "Higher Secondary (12th Grade)",
+    Company: "Rajasthan Board",
+    Location: "India",
     Type: "Full Time",
-    Duration: "Aug 2020 - Present",
+    Duration: "2022",
   },
 ];
 
-// Tech Stack and Tools
 export const techStackDetails = {
   html: html,
   css: css,
@@ -110,66 +91,9 @@ export const techStackDetails = {
   figma: figma,
 };
 
-// Enter your Project Details here
-export const projectDetails = [
-  {
-    title: "Project title 1",
-    image: projectImage1,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 2",
-    image: projectImage2,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 3",
-    image: projectImage3,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 4",
-    image: projectImage4,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 5",
-    image: projectImage5,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    title: "Project title 6",
-    image: projectImage6,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-];
+export const projectDetails = [];
 
-// Enter your Contact Details here
 export const contactDetails = {
-  email: "hi@example.com",
-  phone: "+91 12345 67890",
+  email: "vinayrahi440@gmail.com",
+  phone: "+91 63798993740",
 };
