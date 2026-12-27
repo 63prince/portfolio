@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+﻿import React, { useEffect, useState } from "react";
 
 const CLOUD_NAME = "dp3o0xmai";
 
@@ -269,7 +269,7 @@ function Projects() {
                 src={selected.full}
                 controls
                 autoPlay
-                playsInline
+                playsInline controlsList="nodownload" disablePictureInPicture onContextMenu={(e) => e.preventDefault()}
                 className="w-full rounded-lg"
                 style={{ maxHeight: "75vh" }}
               />

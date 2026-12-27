@@ -88,6 +88,26 @@ function AppContent() {
   const isFirstRender = useRef(true);
 
   useEffect(() => {
+    function blockMediaAction(event) {
+      if (
+        event.target &&
+        event.target.closest &&
+        event.target.closest("img, video, .protected-media")
+      ) {
+        event.preventDefault();
+      }
+    }
+
+    document.addEventListener("contextmenu", blockMediaAction);
+    document.addEventListener("dragstart", blockMediaAction);
+
+    return () => {
+      document.removeEventListener("contextmenu", blockMediaAction);
+      document.removeEventListener("dragstart", blockMediaAction);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!isMobile) {
       isFirstRender.current = false;
       return;

@@ -202,3 +202,16 @@ body {
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
 }
+
+/* Basic image and video save/drag protection */
+img,
+video {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.site-content-layer main img:not([title]) {
+  pointer-events: none;
+}
