@@ -165,32 +165,35 @@ body {
   backdrop-filter: blur(1.5px);
 }
 
-.site-content-layer .text-content,
-.site-content-layer .text-dark-content,
-.site-content-layer .text-light-content,
-.site-content-layer main .text-gray-400,
-.site-content-layer main .text-gray-500,
-.site-content-layer main .text-gray-600,
-.site-content-layer main section p:not([style*="color"]):not(.text-green-text) {
+.site-content-layer main [class*="text-content"],
+.site-content-layer main [class*="text-dark-content"],
+.site-content-layer main [class*="text-light-content"],
+.site-content-layer main [class*="text-gray-400"],
+.site-content-layer main [class*="text-gray-500"],
+.site-content-layer main [class*="text-gray-600"],
+.site-content-layer main section p:not([style*="color"]):not([class*="text-green"]):not([class*="text-gradient"]),
+.site-content-layer footer [class*="text-content"],
+.site-content-layer footer [class*="text-dark-content"],
+.site-content-layer footer [class*="text-light-content"] {
   color: #e2e8f0 !important;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95), 0 0 12px rgba(4, 7, 17, 0.95);
 }
 
-.site-content-layer main h1,
-.site-content-layer main h2,
-.site-content-layer main h3 {
+.site-content-layer main h1:not([class*="text-gradient"]),
+.site-content-layer main h2:not([class*="text-gradient"]),
+.site-content-layer main h3:not([class*="text-gradient"]) {
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9), 0 0 14px rgba(4, 7, 17, 0.9);
 }
 
-.site-content-layer main .border-dark-content,
-.site-content-layer main .border-light-content,
-.site-content-layer main .border-b,
-.site-content-layer main .border-b-2 {
+.site-content-layer main [class*="border-dark-content"],
+.site-content-layer main [class*="border-light-content"],
+.site-content-layer main [class~="border-b"],
+.site-content-layer main [class~="border-b-2"] {
   border-color: rgba(148, 163, 184, 0.35) !important;
 }
 
-.site-content-layer main svg.fill-dark-heading,
-.site-content-layer main svg.fill-light-heading {
+.site-content-layer main svg[class*="fill-dark-heading"],
+.site-content-layer main svg[class*="fill-light-heading"] {
   fill: #e2e8f0 !important;
 }
 
