@@ -24,6 +24,41 @@ const PATH_TO_SECTION = {
   "/contact": "contact",
 };
 
+function BackgroundVideo() {
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    video.defaultMuted = true;
+    const playPromise = video.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => {});
+    }
+  }, []);
+
+  return (
+    <div className="bg-video-wrapper" aria-hidden="true">
+      <video
+        ref={videoRef}
+        className="bg-video-element"
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+      >
+        <source
+          src={`${process.env.PUBLIC_URL}/bg-video.mp4`}
+          type="video/mp4"
+        />
+      </video>
+      <div className="bg-video-overlay" />
+    </div>
+  );
+}
+
 function useIsMobile() {
   const [isMobile, setIsMobile] = useState(() => {
     if (typeof window === "undefined") return false;
@@ -78,37 +113,40 @@ function AppContent() {
 
   return (
     <>
-      <Header />
-      {isMobile ? (
-        <div className="mobile-stack-wrapper">
-          <section id="home" className="mobile-stack-section">
-            <Home />
-          </section>
-          <section id="about" className="mobile-stack-section">
-            <About />
-          </section>
-          <section id="technologies" className="mobile-stack-section">
-            <Technologies />
-          </section>
-          <section id="projects" className="mobile-stack-section">
-            <Projects />
-          </section>
-          <section id="contact" className="mobile-stack-section">
-            <Contact />
-          </section>
-        </div>
-      ) : (
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/technologies" element={<Technologies />} />
-          <Route path="/skills" element={<Technologies />} />
-          <Route path="*" element={<Home />} />
-        </Routes>
-      )}
-      <Footer />
+      <BackgroundVideo />
+      <div className="site-content-layer">
+        <Header />
+        {isMobile ? (
+          <div className="mobile-stack-wrapper">
+            <section id="home" className="mobile-stack-section">
+              <Home />
+            </section>
+            <section id="about" className="mobile-stack-section">
+              <About />
+            </section>
+            <section id="technologies" className="mobile-stack-section">
+              <Technologies />
+            </section>
+            <section id="projects" className="mobile-stack-section">
+              <Projects />
+            </section>
+            <section id="contact" className="mobile-stack-section">
+              <Contact />
+            </section>
+          </div>
+        ) : (
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/technologies" element={<Technologies />} />
+            <Route path="/skills" element={<Technologies />} />
+            <Route path="*" element={<Home />} />
+          </Routes>
+        )}
+        <Footer />
+      </div>
     </>
   );
 }
